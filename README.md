@@ -1,5 +1,8 @@
 # ntt-relayer
 
+
+[![avm-algo-voi-bridge](https://img.shields.io/badge/avm--algo--voi--bridge-8A2BE2)](https://github.com/chopmob-cloud/avm-algo-voi-bridge) [![avm-algovoi-falcon](https://img.shields.io/badge/avm--algovoi--falcon-8A2BE2)](https://github.com/chopmob-cloud/avm-algovoi-falcon) [![avm-hbar-bridge-relayer](https://img.shields.io/badge/avm--hbar--bridge--relayer-8A2BE2)](https://github.com/chopmob-cloud/avm-hbar-bridge-relayer) [![avm-proofpack](https://img.shields.io/badge/avm--proofpack-8A2BE2)](https://github.com/chopmob-cloud/avm-proofpack) [![avm-voi-algo-bridge](https://img.shields.io/badge/avm--voi--algo--bridge-8A2BE2)](https://github.com/chopmob-cloud/avm-voi-algo-bridge)
+
 A custom off-chain relayer for [Wormhole NTT (Native Token Transfer)](https://wormhole.com/docs/learn/messaging/native-token-transfers/overview/) bridging between **Algorand** and **Base**. Runs as two systemd services on a Linux server.
 
 The relayer watches WormholeScan for signed VAAs and submits them to the destination chain's NTT contracts. No funds are held by the relayer — it only pays gas on behalf of the bridge.
