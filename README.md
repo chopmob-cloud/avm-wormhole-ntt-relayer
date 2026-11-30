@@ -507,3 +507,10 @@ This repository is one of a set of AlgoVoi projects for Algorand and Voi settlem
 | [avm-algo-voi-bridge](https://github.com/chopmob-cloud/avm-algo-voi-bridge) | Algorand → VOI mainnet bridge (reverse direction). |
 | **[avm-wormhole-ntt-relayer](https://github.com/chopmob-cloud/avm-wormhole-ntt-relayer)** | Wormhole NTT relayer bridging tokens between Algorand and Base. |
 | [avm-hbar-bridge-relayer](https://github.com/chopmob-cloud/avm-hbar-bridge-relayer) | Treasury-model bridge relayer between Algorand and Hedera (HBAR/HTS). |
+
+## Related
+
+<!-- related:begin -->
+- [`avm-bridge-framework`](https://github.com/chopmob-cloud/avm-bridge-framework): the Algorand and Voi settlement framework design (design complete, nothing built yet)
+- [`avm-hbar-bridge-relayer`](https://github.com/chopmob-cloud/avm-hbar-bridge-relayer): the Algorand and Hedera treasury-model relayer
+<!-- related:end -->
