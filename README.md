@@ -513,7 +513,7 @@ This repository is one of a set of AlgoVoi projects for Algorand and Voi settlem
 <!-- related:begin -->
 Part of the AlgoVoi **algorand** category — [browse the algorand category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Aalgorand).
 
-- [`avm-bridge-framework`](https://github.com/chopmob-cloud/avm-bridge-framework): the Algorand and Voi settlement framework design (design complete, nothing built yet)
+- `avm-bridge-framework`: the Algorand and Voi settlement framework design (design complete, nothing built yet)
 - [`avm-hbar-bridge-relayer`](https://github.com/chopmob-cloud/avm-hbar-bridge-relayer): the Algorand and Hedera treasury-model relayer
 - [`avm-ac2`](https://github.com/chopmob-cloud/avm-ac2): AC2 consent bound to an avm-mesh settlement: proof of who authorised a transaction, on Algorand and Voi
 - [`avm-algo-voi-bridge`](https://github.com/chopmob-cloud/avm-algo-voi-bridge): Algorand to VOI Mainnet Bridge
@@ -521,4 +521,6 @@ Part of the AlgoVoi **algorand** category — [browse the algorand category](htt
 - [`avm-effectproof`](https://github.com/chopmob-cloud/avm-effectproof): Application-effect proofs for Algorand and Voi
 - [`avm-mesh`](https://github.com/chopmob-cloud/avm-mesh): Settlement receipts for the Algorand and Voi mesh
 - [`avm-proofpack`](https://github.com/chopmob-cloud/avm-proofpack): Portable, offline-verifiable transaction evidence for Algorand and Voi, anchored in state proofs
+
+_Private repos, not publicly linkable: `avm-bridge-framework`._
 <!-- related:end -->
